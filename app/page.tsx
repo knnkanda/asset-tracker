@@ -59,7 +59,7 @@ export default function Home() {
     <main className="min-h-screen">
       <header className="bg-white/20 backdrop-blur-md border-b border-white/30 px-4 py-4 sticky top-0 z-10">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
-          <h1 className="text-xl font-bold text-white drop-shadow">資産管理</h1>
+          <h1 className="text-xl font-bold text-white drop-shadow">KNN株式資産管理</h1>
           <button
             onClick={() => {
               setEditTarget(undefined);

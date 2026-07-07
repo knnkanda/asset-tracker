@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "資産管理",
+  title: "KNN株式資産管理",
   description: "国内株式・米国株式・投資信託の月間推移を管理するアプリ",
 };
 
